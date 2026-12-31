@@ -39,7 +39,7 @@ jobs:
       - name: Checkout cloud infra repo
         uses: actions/checkout@v4
         with:
-          repository: clouddevopshub/argocd-gitops
+          repository: ritakumari93/argocd-gitops
           token: ${{ secrets.INFRA_REPO_PAT }}
           path: infra
 
